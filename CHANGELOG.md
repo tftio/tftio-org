@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.12](https://github.com/tftio/tftio-org/compare/v0.1.11...v0.1.12) - 2026-12-28
+
+### Other
+
+- *(deps)* update mise tool pins (non-major) ([#22](https://github.com/tftio/tftio-org/pull/22))
+- *(deps)* update cargo dependencies (non-major) ([#21](https://github.com/tftio/tftio-org/pull/21))
+
 ## [0.1.11](https://github.com/tftio/tftio-org/compare/v0.1.10...v0.1.11) - 2026-11-30
 
 ### Other
