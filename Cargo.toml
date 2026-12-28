@@ -42,7 +42,7 @@ name = "tftio_org"
 path = "src/lib.rs"
 
 [dependencies]
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 
 [dev-dependencies]
-serde_json = "1.0.154"
+serde_json = "1.0.157"
